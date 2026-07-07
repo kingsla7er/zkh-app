@@ -1,0 +1,5 @@
+zkh.db
+__pycache__/
+*.pyc
+.idea/
+.vscode/
